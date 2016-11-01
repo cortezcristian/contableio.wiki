@@ -1,0 +1,3 @@
+- [windows-build-tools not installing Windows SDK 8.1](https://github.com/felixrieseberg/windows-build-tools/issues/9)
+- [a](https://github.com/nodejs/node-gyp/issues/629#issuecomment-153196245)
+- [c](http://landinghub.visualstudio.com/visual-cpp-build-tools)
