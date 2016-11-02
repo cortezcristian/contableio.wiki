@@ -3,8 +3,12 @@
 > electron-rebuild .
 Unable to find electron-prebuilt's version number, either install it or specify an explicit version
 > npm install electron-rebuild@1.3.0 --msvs_version=2015 --save
-> electron-rebuild . -w sqlite3 -p
+> # After installing visual studio comminity 2015 it works
+>  .\node_modules\.bin\electron-rebuild -w sqlite3 -p --msvs_version=2015
 ```
+
+
+<img src="https://www.dropbox.com/s/im6g7mtq0nnxaml/Screenshot%202016-11-02%2013.54.17.png?dl=1" width="600" />
 
 
 ## Articles
@@ -31,4 +35,4 @@ npm install --global --production windows-build-tools
 
 https://github.com/nodejs/node-gyp/issues/307#issuecomment-240556824
 
-<img src="https://www.dropbox.com/s/uvomhx6s940djai/Screenshot%202016-11-02%2013.34.00.png?dl=1" />
+<img src="https://www.dropbox.com/s/uvomhx6s940djai/Screenshot%202016-11-02%2013.34.00.png?dl=1" width="600" />
