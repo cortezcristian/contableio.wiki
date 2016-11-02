@@ -10,6 +10,9 @@ Unable to find electron-prebuilt's version number, either install it or specify 
 
 <img src="https://www.dropbox.com/s/im6g7mtq0nnxaml/Screenshot%202016-11-02%2013.54.17.png?dl=1" width="600" />
 
+```
+> electron-packager . --out=dist --asar --overwrite --platform=win32
+```
 
 ## Articles
 
