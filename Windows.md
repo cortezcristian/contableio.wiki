@@ -14,7 +14,7 @@ Unable to find electron-prebuilt's version number, either install it or specify 
 > electron-packager . --out=dist --asar --overwrite --platform=win32
 ```
 
-## Articles
+## Articles Development
 
 - [windows-build-tools not installing Windows SDK 8.1](https://github.com/felixrieseberg/windows-build-tools/issues/9)
 - [Windows users are not happy.](https://github.com/nodejs/node-gyp/issues/629#issuecomment-153196245)
@@ -23,7 +23,10 @@ Unable to find electron-prebuilt's version number, either install it or specify 
 - [VisualStudioUninstaller](https://github.com/Microsoft/VisualStudioUninstaller/releases)
 - [Unable to find electron-prebuilt's version number](https://github.com/electron/electron-rebuild/issues/35)
 - [Can't rebuild nslog on windows](https://github.com/electron/electron-rebuild/issues/15)
+
+## Articles Build
 - ["Uncaught Error: Cannot find module" after packaging for win32](https://github.com/electron-userland/electron-packager/issues/217)
+- [Package electron-installer-windows](https://www.npmjs.com/package/electron-installer-windows)
 
 ## To try
 
