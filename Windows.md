@@ -6,6 +6,9 @@ Unable to find electron-prebuilt's version number, either install it or specify 
 > electron-rebuild . -w sqlite3 -p
 ```
 
+
+## Articles
+
 - [windows-build-tools not installing Windows SDK 8.1](https://github.com/felixrieseberg/windows-build-tools/issues/9)
 - [Windows users are not happy.](https://github.com/nodejs/node-gyp/issues/629#issuecomment-153196245)
 - [Download Visual C++ Build Tools](http://landinghub.visualstudio.com/visual-cpp-build-tools)
@@ -14,5 +17,18 @@ Unable to find electron-prebuilt's version number, either install it or specify 
 - [Unable to find electron-prebuilt's version number](https://github.com/electron/electron-rebuild/issues/35)
 - [Can't rebuild nslog on windows](https://github.com/electron/electron-rebuild/issues/15)
 
+## To try
+
+- mousetraps solution 
+
+https://github.com/nodejs/node-gyp/issues/629#issuecomment-153196245
+
+- pablorsk solution
+
+```
+npm install --global --production windows-build-tools
+```
+
+https://github.com/nodejs/node-gyp/issues/307#issuecomment-240556824
 
 <img src="https://www.dropbox.com/s/uvomhx6s940djai/Screenshot%202016-11-02%2013.34.00.png?dl=1" />
