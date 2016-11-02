@@ -23,6 +23,7 @@ Unable to find electron-prebuilt's version number, either install it or specify 
 - [VisualStudioUninstaller](https://github.com/Microsoft/VisualStudioUninstaller/releases)
 - [Unable to find electron-prebuilt's version number](https://github.com/electron/electron-rebuild/issues/35)
 - [Can't rebuild nslog on windows](https://github.com/electron/electron-rebuild/issues/15)
+- ["Uncaught Error: Cannot find module" after packaging for win32](https://github.com/electron-userland/electron-packager/issues/217)
 
 ## To try
 
