@@ -1,6 +1,9 @@
 ```
-npm install -g electron-rebuild@1.3.0
-electron-rebuild -v 1.3.0 .
+> npm install -g electron-rebuild@1.3.0
+> electron-rebuild .
+Unable to find electron-prebuilt's version number, either install it or specify an explicit version
+> npm install electron-rebuild@1.3.0 --msvs_version=2015 --save
+> electron-rebuild .
 ```
 
 - [windows-build-tools not installing Windows SDK 8.1](https://github.com/felixrieseberg/windows-build-tools/issues/9)
