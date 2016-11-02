@@ -13,3 +13,6 @@ Unable to find electron-prebuilt's version number, either install it or specify 
 - [VisualStudioUninstaller](https://github.com/Microsoft/VisualStudioUninstaller/releases)
 - [Unable to find electron-prebuilt's version number](https://github.com/electron/electron-rebuild/issues/35)
 - [Can't rebuild nslog on windows](https://github.com/electron/electron-rebuild/issues/15)
+
+
+<img src="https://www.dropbox.com/s/uvomhx6s940djai/Screenshot%202016-11-02%2013.34.00.png?dl=1" />
