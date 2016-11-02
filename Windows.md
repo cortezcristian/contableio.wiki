@@ -3,7 +3,7 @@
 > electron-rebuild .
 Unable to find electron-prebuilt's version number, either install it or specify an explicit version
 > npm install electron-rebuild@1.3.0 --msvs_version=2015 --save
-> electron-rebuild .
+> electron-rebuild . -w sqlite3 -p
 ```
 
 - [windows-build-tools not installing Windows SDK 8.1](https://github.com/felixrieseberg/windows-build-tools/issues/9)
@@ -12,3 +12,4 @@ Unable to find electron-prebuilt's version number, either install it or specify 
 - [Visual C++ Tools for Windows 10 Technical Preview](https://blogs.msdn.microsoft.com/vcblog/2015/03/26/visual-c-tools-for-windows-10-technical-preview/)
 - [VisualStudioUninstaller](https://github.com/Microsoft/VisualStudioUninstaller/releases)
 - [Unable to find electron-prebuilt's version number](https://github.com/electron/electron-rebuild/issues/35)
+- [Can't rebuild nslog on windows](https://github.com/electron/electron-rebuild/issues/15)
