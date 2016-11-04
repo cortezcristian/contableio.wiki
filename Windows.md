@@ -11,7 +11,9 @@ Unable to find electron-prebuilt's version number, either install it or specify 
 <img src="https://www.dropbox.com/s/im6g7mtq0nnxaml/Screenshot%202016-11-02%2013.54.17.png?dl=1" width="600" />
 
 ```
+> set VCTargetsPath=C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V140\
 > electron-packager . --out=dist --asar --overwrite --platform=win32
+> # copy the db folder into dist\Contableio-win32-x64
 ```
 
 ## Articles Development
