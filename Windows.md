@@ -13,6 +13,7 @@ Unable to find electron-prebuilt's version number, either install it or specify 
 ```
 > set VCTargetsPath=C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V140\
 > electron-packager . --out=dist --asar --overwrite --platform=win32
+> npm install -g node-gyp
 > # copy the db folder into dist\Contableio-win32-x64
 ```
 
