@@ -40,6 +40,12 @@ https://github.com/nodejs/node-gyp/issues/629#issuecomment-153196245
 npm install --global --production windows-build-tools
 ```
 
+- Ciantic solution
+
+
+https://github.com/EmergingTechnologyAdvisors/node-serialport/issues/538#issuecomment-252436459
+
+
 https://github.com/nodejs/node-gyp/issues/307#issuecomment-240556824
 
 <img src="https://www.dropbox.com/s/uvomhx6s940djai/Screenshot%202016-11-02%2013.34.00.png?dl=1" width="600" />
